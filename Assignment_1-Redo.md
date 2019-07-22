@@ -1,6 +1,4 @@
-**Youtube Link :** https://www.youtube.com/watch?v=R-OQ0FfK8LM
-
-**Class Diagram : **
+**Class Diagram :**
 
 ![254301](https://user-images.githubusercontent.com/38762366/54880624-7c9e2f00-4e81-11e9-999d-e4e2c3da39ee.png)
 
